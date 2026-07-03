@@ -1,0 +1,13 @@
+DOXYFILE_ENCODING      = UTF-8
+PROJECT_NAME           = "MemoryPoolib"
+PROJECT_BRIEF          = "Fixed-size memory pool allocator"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = include src
+RECURSIVE              = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
