@@ -48,10 +48,7 @@ run()
   auto duration =
     std::chrono::duration_cast<std::chrono::microseconds>(end - start);
 
-  std::println("BlockSize = {}\tBlockPerPage = {}\tnew/delete need {}",
-               g_particlePool.getBlockSize(),
-               g_particlePool.getBlocksPerPage(),
-               duration);
+  std::println("new/delete takes {}", duration);
 }
 
 int

@@ -31,7 +31,7 @@ run()
   auto duration =
     std::chrono::duration_cast<std::chrono::microseconds>(end - start);
 
-  std::println("new/delete need {}", duration);
+  std::println("new/delete takes {}", duration);
 }
 
 int
